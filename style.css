@@ -1,0 +1,97 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body{
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 20px;
+}
+
+top-header{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.welcome h2{
+  color: #45406a;
+  font-size: 20px;
+}
+
+.welcome p{
+  color: 999;
+  font-size: 14px;
+}
+
+.search-box{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-bar input{
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  outline: none;
+  width: 250px;
+}
+
+.profile-photo{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.profile-header{
+  background: linear-gradient(to right,  #d7e1f3, #ffe6cc);
+  height: 100px;
+  border-radius: 10px 10px 0 0;
+  margin-top: 20px;
+}
+
+.profile-card{
+  background: red;
+  padding: 30px;
+  border-radius: 10px;
+  margin-top: -50px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.user-info{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.profile-pic{
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.user-info h3{
+  font-size: 18px;
+  color: #333;
+}
+
+.user-info p{
+  color: #888;
+  font-size: 14px;
+}
+
+.edit-btn{
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
